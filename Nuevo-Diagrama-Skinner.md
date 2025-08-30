@@ -1,0 +1,1 @@
+<img width="3840" height="2438" alt="Diagrama-Skinner" src="https://github.com/user-attachments/assets/884fd957-0534-4686-85c3-1aea0112a308" />
